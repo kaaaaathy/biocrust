@@ -17,7 +17,8 @@
         <span id="sunLabel"></span>
     </div>
 
-    <div id="about"><span style="margin-left:0px">underground paratext</span><br><br>
+    <div id="about">
+        <!-- <span style="margin-left:0px">underground paratext</span><br><br> -->
         this site was lovingly handcoded with basic javascript and uses spencer chang's <a href=''
             target="_blank">play.html library</a>.
         this is placeholder! kRaYtAhaNy is a symbiotic lichenous species comprised of two poetry friends whose
@@ -79,8 +80,11 @@
     aboutLabel.addEventListener('click', event => {
         if (about.style.opacity == 1) {
             about.style.opacity = 0;
+            display: "none";
         } else {
             about.style.opacity = 1;
+            display: "block";
+
         }
     });
 
@@ -104,7 +108,7 @@
     function updateClock() {
         display = new Date().toLocaleString('en-US', { timeZone: 'America/Phoenix' });
         display = display.split(",");
-        clock.innerHTML = "Phoenix, AZ &nbsp;" + display[1];
+        clock.innerHTML = ` "Phoenix, AZ" &nbsp;` + display[1];
     }
 
     function scale(number, inMin, inMax, outMin, outMax) {
