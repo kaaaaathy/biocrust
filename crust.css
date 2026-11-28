@@ -186,7 +186,7 @@
        }
 
        #sunLabel {
-           min-width: 150px;
+           min-width: 175px;
 
 
        }
@@ -222,7 +222,8 @@
        }
 
        #rock1,
-       #rock8 {
+       #rock8,
+       #rock16 {
            top: 1500px;
            left: 1600px;
        }

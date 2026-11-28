@@ -18,17 +18,28 @@
     </div>
 
     <div id="about">
-        <!-- <span style="margin-left:0px">underground paratext</span><br><br> -->
-        this site was lovingly handcoded with basic javascript and uses spencer chang's <a href=''
-            target="_blank">play.html library</a>.
-        this is placeholder! kRaYtAhaNy is a symbiotic lichenous species comprised of two poetry friends whose
-        collaborative ponderings are infected with the spore-like and sporadic fruiting bodies: mycelial poetics and
-        subterranean imaginations which nurture into being webthings, zinethings, and text objects. this is placeholder!
+        biocrust — aka cryptobiotic soil — is magic! we've seen it described as the skin of the desert. don't
+        underestimate the intertangled marvels of this interspecies magnificence helping arid landscapes absorb
+        moisture, resist erosion, and hold nutrients for our friends, the plants!
+        read more <a
+            href='https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/Biocrust%20of%20Western%20US%20Field%20Guide.pdf'
+            target="_blank"> here.</a>
+        <br><br>
+        in our happy and pixelated ersatz biocrust, language, moss, and lichen emerge from the underground when the
+        conditions are right. in this pseudo-ecological model, our entwined plant-texts (harvested from a
+        continuously-incubating burrowsporezone) grow around and against your (t)reading.
+
+        <br><br>
+        pls (t)read with care, and the poetry-crust will respond in time~
+        <br><br>
+        biocrust is brought to you by kRaYtAhNy, a soilborne organism emerging from the long-distance symbiosis of
+        friends kathy wu + Ryan Greene. this webthing was lovingly handcoded with HTML, CSS, javascript and uses spencer
+        chang's <a href='https://playhtml.fun/' target="_blank">play.html library</a> so that everyone can move rocks
+        together.
     </div>
 
     <div id="sun">the sun</div>
     <div id="shade"></div>
-    <!-- <div id="rockzone"> -->
 
     <img can-move id="rock1" src="moss+rocks/rock1.png" alt="" />
     <img can-move id="rock2" src="moss+rocks/rock2.png" alt="" />
@@ -47,7 +58,6 @@
     <img can-move id="rock15" src="moss+rocks/rock15.png" alt="" />
     <img can-move id="rock16" src="moss+rocks/rock16.png" alt="" />
 
-    <!-- </div> -->
 
 </body>
 <script type="module">
@@ -70,20 +80,18 @@
     let words = text.split(' ');
 
     // DECLARE DIVS
-    let clock = document.getElementById('sunLabel')
+    let clock = document.getElementById('sunLabel');
     let sunDiv = document.getElementById('sun');
     let night = document.getElementById('shade');
-    let crust = document.body;
-    let aboutLabel = document.getElementById('aboutLabel');
-    let about = document.getElementById('about');
-
+    let crust = document.body; let
+        aboutLabel = document.getElementById('aboutLabel'); let about = document.getElementById('about');
     aboutLabel.addEventListener('click', event => {
         if (about.style.opacity == 1) {
             about.style.opacity = 0;
-            display: "none";
+            display = "none";
         } else {
             about.style.opacity = 1;
-            display: "block";
+            display = "block";
 
         }
     });
@@ -123,15 +131,10 @@
             word.style.setProperty('letter-spacing', 4 + value * 0.5 + 'px');
 
         });
-        for (let i = 0; i < water.value; i++) {
-            bury();
-        }
-    }
-    function changeWater(value) {
-        frameInterval = 1000 / value * 50;
-        let mossDivs = document.querySelectorAll('.moss');
-        let words = document.querySelectorAll('.word');
-
+        for (let i = 0; i < water.value; i++) { bury(); }
+    } function changeWater(value) {
+        frameInterval = 1000 / value
+            * 50; let mossDivs = document.querySelectorAll('.moss'); let words = document.querySelectorAll('.word');
         mossDivs.forEach(moss => {
             moss.style.width = value * 4 + 'px';
             moss.style.height = value * 4 + 'px';
@@ -152,9 +155,9 @@
             let stretchAmt = 1 + value / 25;
             words.forEach(word => {
                 if (value < 12) {
-                    word.style.setProperty('transform', 'skew(' + value * 2 + 'deg) scaleY(' + stretchAmt + ')');
-                }
-                if (value >= 12) {
+                    word.style.setProperty('transform', 'skew(' + value * 2 + 'deg) scaleY(' + stretchAmt
+                        + ')');
+                } if (value >= 12) {
                     word.style.setProperty('transform', 'skew(' + value * -2 + 'deg) scaleY(' + stretchAmt + ')');
                 }
             });
@@ -167,25 +170,17 @@
 
     function nightCheck(value) {
         // check to see if between sunrise or sunset
-        if (value > 17 && value <= 24) {
-            return 0.03 * value;
-        }
-        if (value > 0 && value < 5) {
-            return 0.95 / value;
-        }
-        else {
-            return 0;
-        }
-    }
-
-    function bury() {
-        let words = document.querySelectorAll('.word');
-        let visible = [];
-        words.forEach(word => {
-            if (!word.classList.contains('underground')) {
-                visible.push(word);
-            }
-        })
+        if (value > 17 && value <= 24) { return 0.03 * value; } if (value > 0 && value < 5) {
+            return 0.95 /
+                value;
+        } else { return 0; }
+    } function bury() {
+        let
+            words = document.querySelectorAll('.word'); let visible = []; words.forEach(word => {
+                if (!word.classList.contains('underground')) {
+                    visible.push(word);
+                }
+            })
         let r = Math.floor(Math.random() * visible.length);
         visible[r].classList.add('underground');
     }
