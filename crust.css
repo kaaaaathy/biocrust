@@ -109,7 +109,7 @@
        }
 
        #elements {
-           color: white;
+           color: cornsilk;
            display: flex;
            height: 40px;
            flex-flow: row nowrap;
@@ -122,11 +122,15 @@
 
        }
 
-       span {
+       #elements span {
            margin: 0px 10px 0px 20px;
            font-family: 'Inconsolata', monospace;
            font-size: 12px;
 
+       }
+
+       #about span {
+           color: burlywood;
        }
 
        h1 {
@@ -202,13 +206,13 @@
            line-height: 15px;
            transition: opacity 1s ease;
            width: 333px;
-           color: white;
+           color: cornsilk;
            height: auto;
            position: absolute;
            letter-spacing: 1px;
            top: 50px;
            margin: 15px;
-           z-index: 99;
+           z-index: 3;
        }
 
 
@@ -219,7 +223,7 @@
            opacity: 1;
            position: absolute;
            cursor: grab;
-           z-index: 100;
+           z-index: 10;
 
        }
 

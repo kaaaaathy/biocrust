@@ -18,23 +18,25 @@
     </div>
 
     <div id="about">
-        biocrust — aka cryptobiotic soil — is magic! we've seen it described as the skin of the desert. don't
+        biocrust — aka <span>cryptobiotic soil</span> — is magic! we've seen it described as the skin of the desert.
+        don't
         underestimate the intertangled marvels of this interspecies magnificence helping arid landscapes absorb
-        moisture, resist erosion, and hold nutrients for our friends, the plants!
+        moisture, resist erosion, + hold nutrients for our friends, the plants!
         read more <a
             href='https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/Biocrust%20of%20Western%20US%20Field%20Guide.pdf'
-            target="_blank"> here.</a>
+            target="_blank">here</a>.
         <br><br>
-        in our happy and pixelated ersatz biocrust, language, moss, and lichen emerge from the underground when the
+        in our happy + pixelated ersatz biocrust, language, moss, + lichen emerge from the underground when the
         conditions are right. in this pseudo-ecological model, our entwined plant-texts (harvested from a
-        continuously-incubating burrowsporezone) grow around and against your (t)reading.
+        continuously-incubating burrowsporezone) grow around + against your <span>(t)reading</span>.
 
         <br><br>
-        pls (t)read with care, and the poetry-crust will respond in time~
+        pls <span>(t)read</span> with care, + the poetry-crust will respond in time~
         <br><br>
-        biocrust is brought to you by kRaYtAhNy, a soilborne organism emerging from the long-distance symbiosis of
-        friends kathy wu + Ryan Greene. this webthing was lovingly handcoded with HTML, CSS, javascript and uses spencer
-        chang's <a href='https://playhtml.fun/' target="_blank">play.html library</a> so that everyone can move rocks
+        biocrust is brought to you by <span>kRaYtAhNy</span>, a soilborne organism emerging from the long-distance
+        symbiosis of
+        friends kathy wu + Ryan Greene. this webthing was lovingly handcoded with HTML, CSS, javascript + <a
+            href='https://playhtml.fun/' target="_blank">play.html</a> so that everyone can move rocks
         together.
     </div>
 
@@ -152,14 +154,13 @@
         night.style.opacity = nightCheck(value);
         if (nightCheck(value) == 0) {
             let stretchAmt = 1 + value / 25;
-            words.forEach(word => {
+            for (let i = 0; i < words.length; i++) {
                 if (value < 12) {
-                    word.style.setProperty('transform', 'skew(' + value * 2 + 'deg) scaleY(' + stretchAmt
-                        + ')');
+                    words[i].style.setProperty('transform', 'skew(' + value * 2 + 'deg) scaleY(' + stretchAmt + ')');
                 } if (value >= 12) {
-                    word.style.setProperty('transform', 'skew(' + value * -2 + 'deg) scaleY(' + stretchAmt + ')');
+                    words[i].style.setProperty('transform', 'skew(' + value * -2 + 'deg) scaleY(' + stretchAmt + ')');
                 }
-            });
+            };
         }
         // sun comes on screen around 5am, goes away around 6
         sunDiv.style.left = scale(value, 5, 18, -400, window.innerWidth) + "px";
@@ -235,7 +236,7 @@
                 });
 
                 let d = Math.floor(Math.random() * 30) - 15;
-                div.style.setProperty('transform', 'rotate(' + d + 'deg)');
+                div.style.setProperty('rotate', d + 'deg');
                 crust.append(div);
                 if (word.includes('m') || word.includes('o') || word.includes('s')) {
                     makeMoss(x, y);
