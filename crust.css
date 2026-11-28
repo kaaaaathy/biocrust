@@ -194,7 +194,7 @@
        }
 
        #placeLabel a {
-           color: cornsilk;
+           color: cornsilk !important;
        }
 
 
