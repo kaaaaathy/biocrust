@@ -99,7 +99,6 @@
            mix-blend-mode: darken;
            text-align: center;
            display: block;
-
            animation: 10s mossGrow alternate infinite;
 
        }
@@ -212,7 +211,7 @@
 
        /* img == rock. this is for rocks */
        img {
-           width: 250px;
+           width: 150px;
            opacity: 1;
            position: absolute;
            cursor: grab;
@@ -220,39 +219,52 @@
 
        }
 
-       #rock1 {
+       #rock1,
+       #rock8 {
            top: 1500px;
            left: 1600px;
        }
 
-       #rock2 {
+       #rock2,
+       #rock9 {
            top: 100px;
            left: 1420px;
        }
 
-       #rock3 {
+       #rock,
+       #rock10 {
            top: 980px;
            left: 500px;
        }
 
-       #rock4 {
+       #rock4,
+       #rock11 {
            top: 1060px;
            left: 900px;
        }
 
-       #rock5 {
+       #rock5,
+       #rock12 {
            top: 930px;
            left: 10px;
        }
 
-       #rock6 {
+       #rock6,
+       #rock13 {
            top: 220px;
            left: 500px;
        }
 
-       #rock7 {
+       #rock7,
+       #rock14 {
            top: 1800px;
            left: 440px;
+       }
+
+       #rock8,
+       #rock15 {
+           top: 1400px;
+           left: 240px;
        }
 
 
