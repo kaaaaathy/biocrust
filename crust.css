@@ -189,11 +189,14 @@
 
        }
 
-       #sunLabel {
-           min-width: 175px;
-
-
+       #placeLabel {
+           padding-left: 10px;
        }
+
+       #placeLabel a {
+           color: cornsilk;
+       }
+
 
        a {
            color: yellowgreen;

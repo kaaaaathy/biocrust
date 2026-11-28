@@ -14,6 +14,9 @@
         <span id="aboutLabel">what's this?</span>
         <span>wind </span><input type="range" min="1" max="10" value="5" step="1" id="x">
         <span>water </span> <input type="range" min="25" max="100" value="25" step="1" id="y">
+        <span id="placeLabel">
+            "<a href='https://native-land.ca/place?center=-112.075098,33.44823&placename=Phoenix,%20Arizona,%20United%20States'
+                target='_blank'>Phoenix, AZ</a>"</span>
         <span id="sunLabel"></span>
     </div>
 
@@ -117,7 +120,7 @@
     function updateClock() {
         display = new Date().toLocaleString('en-US', { timeZone: 'America/Phoenix' });
         display = display.split(",");
-        clock.innerHTML = ` "Phoenix, AZ" &nbsp;` + display[1];
+        clock.innerHTML = display[1];
     }
 
     function scale(number, inMin, inMax, outMin, outMax) {
