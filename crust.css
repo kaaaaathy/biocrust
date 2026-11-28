@@ -185,16 +185,22 @@
            min-width: 80px;
            text-align: center;
            padding-left: 5px;
-
-
        }
 
-       #placeLabel {
-           padding-left: 10px;
+       #placeLabel,
+       #sunLabel {
+           width: 80px;
+           text-align: center;
+       }
+
+       #sunLabel {
+           margin-left: 10px !important;
+
        }
 
        #placeLabel a {
            color: cornsilk !important;
+
        }
 
 
