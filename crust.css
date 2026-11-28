@@ -197,16 +197,18 @@
 
        #about {
            opacity: 0;
+           font-family: 'inconsolata', monospace;
+           font-size: 12px;
+           line-height: 15px;
            transition: opacity 1s ease;
-           width: 400px;
+           width: 333px;
            color: white;
            height: auto;
            position: absolute;
            letter-spacing: 1px;
            top: 50px;
            margin: 15px;
-           z-index: 100;
-           display: none;
+           z-index: 99;
        }
 
 
@@ -217,7 +219,7 @@
            opacity: 1;
            position: absolute;
            cursor: grab;
-           z-index: 5;
+           z-index: 100;
 
        }
 
