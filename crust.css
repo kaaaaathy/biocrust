@@ -15,22 +15,25 @@
            width: 300%;
            height: 300%;
            user-select: none;
+
        }
 
 
 
        #roots {
            z-index: 0;
-           width: 400%;
-           height: 400%;
+           width: 300%;
+           height: 300%;
            background-image: url('roots.svg');
-           background-size: 33%;
+           background-size: 40%;
            opacity: 0.5;
+           overflow: hidden;
            background-repeat: repeat;
            mix-blend-mode: multiply;
            position: absolute;
-           top: -300px;
-           left: -300px;
+           top: -100px;
+           left: -100px;
+           padding: 100px;
            pointer-events: none;
        }
 
