@@ -39,8 +39,8 @@
         biocrust is brought to you by <span>kRaYtAhNy</span>, a soilborne organism emerging from the long-distance
         symbiosis of
         friends kathy wu + Ryan Greene. this webthing was lovingly handcoded with HTML, CSS, javascript + <a
-            href='https://playhtml.fun/' target="_blank">play.html</a> so that everyone can move rocks
-        together.
+            href='https://playhtml.fun/' target="_blank">play.html</a> (which lets everyone move rocks
+        together.)
     </div>
 
     <div id="sun">the sun</div>
@@ -92,10 +92,19 @@
     let aboutLabel = document.getElementById('aboutLabel');
     let about = document.getElementById('about');
     aboutLabel.addEventListener('click', event => {
-        if (about.style.opacity == 1) {
+        if (about.style.display == "block") {
             about.style.opacity = 0;
-        } else {
-            about.style.opacity = 1;
+            setTimeout(function () {
+                about.style.display = "none";
+            }, 600);
+
+        }
+        else {
+            about.style.display = "block";
+            setTimeout(function () {
+                about.style.opacity = 1;
+            }, 100);
+
 
         }
     });
@@ -177,7 +186,9 @@
             return 0.95 /
                 value;
         } else { return 0; }
-    } function bury() {
+    }
+
+    function bury() {
         let
             words = document.querySelectorAll('.word'); let visible = []; words.forEach(word => {
                 if (!word.classList.contains('underground')) {
